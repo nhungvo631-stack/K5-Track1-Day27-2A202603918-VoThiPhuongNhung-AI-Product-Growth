@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Võ Thị Phương Nhung
+- Mã học viên: 2A202603918
+- Lớp: L3B
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Giữ chân tuần 1 hiện là 49% ở đợt 3, màu XÁM vì chưa có mốc tự đo.
+- Luật chạy đầu tiên: Luật 1 tạm dừng tăng chi quảng cáo 7 ngày vì W1 giảm 2 lần liên tiếp từ 58% xuống 55% rồi 49%.
+- Tôi sẽ KHÔNG: mua thêm lượt cài để bù mức giảm 6 điểm phần trăm ở đợt gần nhất.
